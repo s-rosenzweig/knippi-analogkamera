@@ -26,9 +26,13 @@
   flex: 1;
   min-width: 0;
 }
-.hero-shot {
+/* overview: title page + flow side by side */
+.hero-shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
   width: 100%;
-  max-width: 22rem;
+  max-width: 44rem;
   margin-inline: auto;
 }
 .hero-cta {
@@ -93,10 +97,16 @@
     width: 5.5rem;
     height: 5.5rem;
   }
-  .hero-shot {
-    max-width: 26rem;
+  .hero-shots {
+    gap: 2rem;
   }
 }
+
+/* screenshot shadows in the colour of each screenshot's title banner */
+.shadow-green { box-shadow: 4px 4px 0 0 #2aaf90; }   /* Analog-Kamera, Hashtag */
+.shadow-yellow { box-shadow: 4px 4px 0 0 #f1a512; }  /* Ort & Zeitstempel */
+.shadow-red { box-shadow: 4px 4px 0 0 #dd4111; }     /* Vintage-Modus */
+.shadow-mint { box-shadow: 4px 4px 0 0 #a1d5b1; }    /* Analog-Effekte */
 
 /* App screenshot frames */
 .shot-frame {
@@ -117,10 +127,13 @@
 .shot-flow {
   margin-top: 3.5rem;
 }
+/* examples: 2x2, same width as the overview pair */
 .shots-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  max-width: 44rem;
+  margin-inline: auto;
 }
 @media (min-width: 768px) {
   .shot-img--flow {
@@ -130,7 +143,7 @@
     margin-top: 4.5rem;
   }
   .shots-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
   }
 }
 

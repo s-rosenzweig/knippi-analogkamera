@@ -43,9 +43,13 @@
         knippi: 'Knïppi',
         place: 'Ort & Zeitstempel',
         hashtag: 'Hashtag-Funktion',
-        alt1: 'knïppi App: Sucher mit Filmrolle Summer und Zeitstempel',
+        vintage: 'Vintage-Modus',
+        alt1: 'knïppi App: Sucher mit Filmrolle Sommerurlaub und Zeitstempel',
         alt2: 'Ort- und Zeitstempel auf dem Foto im Sucher',
         alt3: 'Hashtag-Funktion im Sucher',
+        alt4: 'Vintage-Modus: Sucher mit Grain, Kratzern und Lichtreflex',
+        effects: 'Analog-Effekte',
+        alt5: 'Analog-Effekte: dasselbe Foto mit verschiedenen Retrofiltern',
       },
       privacy: {
         heading: 'Datenschutzerklärung',
@@ -129,9 +133,13 @@
         knippi: 'Knïppi',
         place: 'Place & date stamp',
         hashtag: 'Hashtag',
-        alt1: 'knïppi app: viewfinder with Summer film roll and date stamp',
+        vintage: 'Vintage mode',
+        alt1: 'knïppi app: viewfinder with Summer Holidays film roll and date stamp',
         alt2: 'Place and date stamp on the photo in the viewfinder',
         alt3: 'Hashtag in the viewfinder',
+        alt4: 'Vintage mode: viewfinder with grain, scratches and light leak',
+        effects: 'Analog effects',
+        alt5: 'Analog effects: the same photo with different retro filters',
       },
       privacy: {
         heading: 'Privacy policy',
@@ -215,9 +223,13 @@
         knippi: 'Knïppi',
         place: 'Ort & Ziitstämpel',
         hashtag: 'Hashtag-Funkzion',
-        alt1: 'knïppi App: Suecher mit Filmrolle Summer und Ziitstämpel',
+        vintage: 'Vintage-Modus',
+        alt1: 'knïppi App: Suecher mit Filmrolle Summerferie und Ziitstämpel',
         alt2: 'Ort- und Ziitstämpel uf em Foto im Suecher',
         alt3: 'Hashtag-Funkzion im Suecher',
+        alt4: 'Vintage-Modus: Suecher mit Grain, Chratzer und Liechtreflex',
+        effects: 'Analog-Effekt',
+        alt5: 'Analog-Effekt: s gliiche Foto mit verschiedene Retrofilter',
       },
       privacy: {
         heading: 'Dateschutzerklärig',
@@ -333,6 +345,10 @@
     document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
       var val = lookup(catalogs[lang], el.getAttribute('data-i18n-aria'));
       if (val != null) el.setAttribute('aria-label', val);
+    });
+    // Screenshots exist once per language: imgs/<lang>/<file>
+    document.querySelectorAll('[data-i18n-img]').forEach(function (el) {
+      el.setAttribute('src', 'imgs/' + lang + '/' + el.getAttribute('data-i18n-img'));
     });
     document.querySelectorAll('[data-i18n-href]').forEach(function (el) {
       var val = lookup(catalogs[lang], el.getAttribute('data-i18n-href'));
