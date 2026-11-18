@@ -30,7 +30,7 @@
         feat1: 'Zeit- und Ortsstempel für deine Bilder',
         feat2: 'Individuelle Hashtags auf jedem Foto',
         feat3: 'Direkter Upload fürs online drucken',
-        ctaIos: 'Test App (iOS)',
+        ctaIos: 'App Store (iOS)',
       },
       android: {
         label: 'Android-Test',
@@ -119,7 +119,7 @@
         feat1: 'Date and place stamps on your photos',
         feat2: 'Custom hashtags on every photo',
         feat3: 'Direct upload for online printing',
-        ctaIos: 'Test App (iOS)',
+        ctaIos: 'App Store (iOS)',
       },
       android: {
         label: 'Android test',
@@ -208,7 +208,7 @@
         feat1: 'Ziit- und Ortsstämpel für dini Bilder',
         feat2: 'Individuelli Hashtags uf jedem Foto',
         feat3: 'Direkt ufelade zum online drucke',
-        ctaIos: 'Test App (iOS)',
+        ctaIos: 'App Store (iOS)',
       },
       android: {
         label: 'Android-Test',
