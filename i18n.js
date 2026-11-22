@@ -343,6 +343,13 @@
       var val = lookup(catalogs[lang], el.getAttribute('data-i18n-aria'));
       if (val != null) el.setAttribute('aria-label', val);
     });
+    // Videos exist in German and English only: video/<name>-<de|en>.mp4 (+ .jpg poster); Swiss German gets German
+    document.querySelectorAll('[data-i18n-video]').forEach(function (el) {
+      var base = 'video/' + el.getAttribute('data-i18n-video') + '-' + (lang === 'en' ? 'en' : 'de');
+      if (el.getAttribute('src') === base + '.mp4') return;
+      el.setAttribute('poster', base + '.jpg');
+      el.setAttribute('src', base + '.mp4');
+    });
     // Screenshots exist once per language: imgs/<lang>/<file>
     document.querySelectorAll('[data-i18n-img]').forEach(function (el) {
       el.setAttribute('src', 'imgs/' + lang + '/' + el.getAttribute('data-i18n-img'));
