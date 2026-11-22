@@ -41,6 +41,9 @@
   justify-content: center;
   gap: 0.75rem;
 }
+/* hero buttons: offset shadows like the screenshots */
+.cta-shadow-teal { box-shadow: 3.5px 3.5px 0 0 #1FA68A; }
+.cta-shadow-orange { box-shadow: 3.5px 3.5px 0 0 #E55B2B; }
 .android-test {
   width: 100%;
   box-sizing: border-box;
