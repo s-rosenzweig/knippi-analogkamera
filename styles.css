@@ -309,9 +309,26 @@ a.store-link:hover { color: var(--color-white); }
     display: inline-flex;
   }
 
-  /* Keep brand / content padding aligned; hide store badges if crowded */
+  /* Mobile header: brand, the two download buttons, menu. Language and Instagram live in the drawer. */
+  .header-store--ig,
+  .lang-toggle--header {
+    display: none !important;
+  }
   .header-stores {
-    display: none;
+    gap: 6px;
+  }
+  .site-header {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+  #brand-header-trigger {
+    gap: 8px;
+  }
+  .header-store {
+    height: 32px;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    font-size: 10px !important;
   }
 
   .nav-overlay {
@@ -369,6 +386,28 @@ a.store-link:hover { color: var(--color-white); }
 
   body.nav-open {
     overflow: hidden;
+  }
+}
+
+.drawer-extras {
+  display: none;
+}
+/* very narrow phones: the icon alone carries the brand, so both download buttons fit */
+@media (max-width: 389.98px) {
+  #brand-header-trigger h1 {
+    display: none;
+  }
+}
+@media (max-width: 767.98px) {
+  .drawer-extras {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 4px;
+  }
+  .lang-toggle--drawer {
+    height: 32px;
   }
 }
 
